@@ -43,3 +43,6 @@ jobs:
             docker compose pull
             docker compose up -d
             docker image prune -f
+            echo "Checking application health"
+            curl localhost:3000/health
+            curl localhost:3000
