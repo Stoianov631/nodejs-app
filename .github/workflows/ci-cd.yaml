@@ -44,5 +44,6 @@ jobs:
             docker compose up -d
             docker image prune -f
             echo "Checking application health"
+            sleep 30
             curl localhost:3000/health
             curl localhost:3000
